@@ -142,7 +142,7 @@ the routes are handled in the browser.
 tickets, with live availability, seat holds, best available and, on every plan,
 a 3D view from each seat. 3D is offered for venues up to 60,000 seats; `SeatPicker` and `SeasonPicker`
 take `max3DSeats` to change the limit. A 200,000-seat stadium
-chart is ready in 1.95 s on desktop, and you pay only for sold seats: 100 a month are free,
+chart is ready in 0.53 s on desktop, and you pay only for sold seats: 100 a month are free,
 then 10 cents down to 5 cents a seat. The routes in this repository run each of
 them with your own keys, and the control room route shows `SeatManager`, the
 staff board.
