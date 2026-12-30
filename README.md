@@ -8,7 +8,7 @@ to your own checkout.
 [Tutorial](https://docs.seatlayer.io/buyer-sdk/react-seating-chart/) ·
 [Next.js version](https://github.com/seatlayer/seatlayer-nextjs-example)
 
-![React seat picker with two seats chosen on a theatre seat map, the price and a button to the checkout](./docs/react-seat-map.jpg)
+![React seat picker in 3D: the card of one seat shows the view from it, its price and a button to add it](./docs/react-seat-map.jpg)
 
 Built with Vite, TypeScript and
 [`@seatlayer/react`](https://www.npmjs.com/package/@seatlayer/react). The code is
